@@ -8,18 +8,26 @@ import 'accordion-js/dist/accordion.min.css';
 
 const container = document.querySelector('.about-accordion-container');
 
-new Accordion(container, {
-  openOnInit: [0],
-  showMultiple: false,
-  duration: 500,
-  elementClass: 'about-ac',
-  panelClass: 'about-ac-panel',
-  triggerClass: 'about-ac-btn',
-});
+if (container) {
+  new Accordion(container, {
+    openOnInit: [0],
+    showMultiple: false,
+    duration: 500,
+    elementClass: 'about-ac',
+    panelClass: 'about-ac-panel',
+    triggerClass: 'about-ac-btn',
+  });
+}
 
 // INITIALIZE SWIPER
 
-new Swiper('.about-skills', {
+function cleanSlideRoles(root) {
+  root.querySelectorAll('li.about-skills-item[role]').forEach(el => {
+    el.removeAttribute('role');
+  });
+}
+
+const skillsSwiper = new Swiper('.about-skills', {
   navigation: {
     nextEl: '.about-swiper-btn',
   },
@@ -54,7 +62,38 @@ new Swiper('.about-skills', {
       spaceBetween: 0,
     },
   },
+  on: {
+    init(swiper) {
+      cleanSlideRoles(swiper.el);
+    },
+    slideChange(swiper) {
+      cleanSlideRoles(swiper.el);
+    },
+    loopFix(swiper) {
+      cleanSlideRoles(swiper.el);
+    },
+  },
 });
+
+const skillsList = document.querySelector('.about-skills-list');
+if (skillsList) {
+  cleanSlideRoles(skillsSwiper.el);
+  new MutationObserver(mutations => {
+    for (const mutation of mutations) {
+      if (
+        mutation.type === 'attributes' &&
+        mutation.target instanceof HTMLElement &&
+        mutation.target.matches('li.about-skills-item[role]')
+      ) {
+        mutation.target.removeAttribute('role');
+      }
+    }
+  }).observe(skillsList, {
+    subtree: true,
+    attributes: true,
+    attributeFilter: ['role'],
+  });
+}
 
 document.querySelectorAll('[id^="ac-trigger-"]').forEach(btn => {
   const syncLabel = () => {
@@ -67,9 +106,3 @@ document.querySelectorAll('[id^="ac-trigger-"]').forEach(btn => {
     attributeFilter: ['aria-expanded'],
   });
 });
-
-document
-  .querySelectorAll('.swiper-wrapper[role], .swiper-slide[role]')
-  .forEach(el => {
-    if (el.tagName === 'LI') el.removeAttribute('role');
-  });

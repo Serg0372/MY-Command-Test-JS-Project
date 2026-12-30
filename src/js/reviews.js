@@ -5,7 +5,7 @@ import iziToast from 'izitoast';
 
 const listEl = document.querySelector('.js-reviews-box-list');
 
-axios.defaults.baseURL ='https://portfolio-js.b.goit.study/api';
+axios.defaults.baseURL = 'https://portfolio-js.b.goit.study/api';
 
 async function getReviewsData() {
   try {
@@ -54,33 +54,32 @@ async function renderReviews() {
 }
 
 async function initSwiper() {
-    await renderReviews();
+  await renderReviews();
 
-    new Swiper('.reviews-swiper', {
-        modules: [Keyboard],
-        direction: 'horizontal',
+  new Swiper('.reviews-swiper', {
+    modules: [Keyboard],
+    direction: 'horizontal',
+    slidesPerView: 1,
+    spaceBetween: 16,
+    navigation: {
+      nextEl: '.js-reviews-btn-next',
+      prevEl: '.js-reviews-btn-previous',
+    },
+    keyboard: {
+      enabled: true,
+      onlyInViewport: true,
+    },
+    breakpoints: {
+      320: {
         slidesPerView: 1,
-        spaceBetween: 16,
-        navigation: {
-            nextEl: '.js-reviews-btn-next',
-            prevEl: '.js-reviews-btn-previous',
-        },
-        keyboard: {
-            enabled: true,
-            onlyInViewport: true,
-        },
-        breakpoints: {
-            320: {
-                slidesPerView: 1,
-            },
-            768: {
-                slidesPerView: 2,
-            },
-            1440: {
-                slidesPerView: 4,
-            },
-        },
-    });
+      },
+      768: {
+        slidesPerView: 2,
+      },
+      1440: {
+        slidesPerView: 4,
+      },
+    },
+  });
 }
 initSwiper();
-

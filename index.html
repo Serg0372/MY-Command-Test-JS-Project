@@ -1,10 +1,10 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-       <link rel="icon" type="image/png" sizes="32x32" href="/MY-Command-Test-JS-Project/Favicon.png">
- <!-- <link rel="icon" type="image/svg+xml" href="/Favicon.svg" /> -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/MY-Command-Test-JS-Project/Favicon.png" />
+    <!-- <link rel="icon" type="image/svg+xml" href="/Favicon.svg" /> -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -18,30 +18,33 @@
       crossorigin="anonymous"
       referrerpolicy="no-referrer"
     />
-
+    <meta
+      name="description"
+      content="Front-end developer portfolio featuring responsive web projects, interactive JavaScript components, and performance and accessibility optimization."
+    />
     <title>Portfolio-project-test</title>
     <script type="module" crossorigin src="/MY-Command-Test-JS-Project/index.js"></script>
     <link rel="modulepreload" crossorigin href="/MY-Command-Test-JS-Project/assets/vendor-C1eDU2B9.js">
     <link rel="stylesheet" crossorigin href="/MY-Command-Test-JS-Project/assets/vendor-Cxpvzc90.css">
-    <link rel="stylesheet" crossorigin href="/MY-Command-Test-JS-Project/assets/index-BcFv5Fwy.css">
+    <link rel="stylesheet" crossorigin href="/MY-Command-Test-JS-Project/assets/index-CUKEYl-1.css">
   </head>
   <body>
     <header class="header">
   <div class="container header-container">
     <div class="header-logo">
-      <a href="#">
+      <a class="header-logo" href="./index.html" aria-label="Home">
         <img
           class="header-img"
-          srcset="/MY-Command-Test-JS-Project/assets/logo@2x-B3BiDurH.png 2x"
           src="/MY-Command-Test-JS-Project/assets/logo-dvBYZX_W.png"
-          alt="Lloyd Jeferson logo"
-          width="80px"
-          height="80px"
-        /></a>
-        <svg class="header-logo-jeff" width="84px" height="19px">
-          <use href="/MY-Command-Test-JS-Project/assets/icons-C-ZJ85ZB.svg#icon-jefferson"></use>
-        </svg>
-      
+          srcset="/MY-Command-Test-JS-Project/assets/logo@2x-B3BiDurH.png 2x"
+          alt="Lloyd Jefferson"
+          width="80"
+          height="80"
+        />
+      </a>
+      <svg class="header-logo-jeff" width="84px" height="19px">
+        <use href="/MY-Command-Test-JS-Project/assets/icons-C-ZJ85ZB.svg#icon-jefferson"></use>
+      </svg>
     </div>
 
     <div class="menu-flex">
@@ -69,7 +72,11 @@
 
     <a class="header-button" href="#work-together">Order the project</a>
 
-    <button class="header-btn-burger js-open-menu" type="button">
+    <button
+      class="header-btn-burger js-open-menu"
+      type="button"
+      aria-label="Open menu"
+    >
       <svg class="header-icon-burger" width="28px" height="28px">
         <use href="/MY-Command-Test-JS-Project/assets/icons-C-ZJ85ZB.svg#icon-burger"></use>
       </svg>
@@ -103,7 +110,11 @@
         <div class="menu-mobile-background menu-in-view"></div>
       </div>
 
-      <button class="menu-close-btn js-close-menu" type="button">
+      <button
+        class="menu-close-btn js-close-menu"
+        type="button"
+        aria-label="Close menu"
+      >
         <svg class="menu-close-btn-icon" width="28px" height="28px">
           <use href="/MY-Command-Test-JS-Project/assets/icons-C-ZJ85ZB.svg#icon-close"></use>
         </svg>
@@ -257,7 +268,7 @@
     <div class="about-ac ac">
       <div class="about-wrap">
         <h3 class="about-subtitle ac-header">About me</h3>
-        <button class="about-ac-btn" type="button">
+        <button aria-label="Toggle section" class="about-ac-btn" type="button">
           <svg class="about-btn-icon" width="18" height="18">
             <use href="/MY-Command-Test-JS-Project/assets/icons-C-ZJ85ZB.svg#icon-arrow-down"></use>
           </svg>
@@ -290,7 +301,7 @@
     <div class="about-ac ac">
       <div class="about-wrap">
         <h3 class="about-subtitle ac-header">Role</h3>
-        <button class="about-ac-btn" type="button">
+        <button aria-label="Toggle section" class="about-ac-btn" type="button">
           <svg class="about-btn-icon" width="18" height="18">
             <use href="/MY-Command-Test-JS-Project/assets/icons-C-ZJ85ZB.svg#icon-arrow-down"></use>
           </svg>
@@ -308,7 +319,7 @@
     <div class="about-ac ac">
       <div class="about-wrap">
         <h3 class="about-subtitle ac-header">Education</h3>
-        <button class="about-ac-btn" type="button">
+        <button aria-label="Toggle section" class="about-ac-btn" type="button">
           <svg class="about-btn-icon" width="18" height="18">
             <use href="/MY-Command-Test-JS-Project/assets/icons-C-ZJ85ZB.svg#icon-arrow-down"></use>
           </svg>
@@ -343,11 +354,15 @@
         <li class="about-skills-item">TypeScript</li>
       </ul>
     </div>
-    <div class="about-swiper-btn about-swiper-btn-next">
+    <button
+      class="about-swiper-btn about-swiper-btn-next"
+      type="button"
+      aria-label="Next skill"
+    >
       <svg class="about-skills-btn-icon" width="28" height="28">
         <use href="/MY-Command-Test-JS-Project/assets/icons-C-ZJ85ZB.svg#icon-arrow-narrow-right"></use>
       </svg>
-    </div>
+    </button>
   </div>
 </section>
       <section class="benefits section" id="benefits">
@@ -445,11 +460,11 @@
                 media="(min-width: 767px)"
               />
 
-              <img
+              <picture><source srcset="/MY-Command-Test-JS-Project/assets/proj_desk_1-Ceseyx17.webp" type="image/webp"><img
                 class="projects-image"
                 src="/MY-Command-Test-JS-Project/assets/proj_tab_1-B9yWB-Be.jpg"
                 alt="design example one"
-              />
+              /></picture>
             </picture>
           </div>
         </li>
@@ -486,11 +501,11 @@
                 media="(min-width: 767px)"
               />
 
-              <img
+              <picture><source srcset="/MY-Command-Test-JS-Project/assets/proj_desk_2-_X4I6ZaU.webp" type="image/webp"><img
                 class="projects-image"
                 src="/MY-Command-Test-JS-Project/assets/proj_tab_2-2XM29LCS.jpg"
                 alt="design example two"
-              />
+              /></picture>
             </picture>
           </div>
         </li>
@@ -527,22 +542,22 @@
                 media="(min-width: 767px)"
               />
 
-              <img
+              <picture><source srcset="/MY-Command-Test-JS-Project/assets/proj_desk_3-DYZJsRF7.webp" type="image/webp"><img
                 class="projects-image"
                 src="/MY-Command-Test-JS-Project/assets/proj_tab_3-CvcX1Vug.jpg"
                 alt="design example three"
-              />
+              /></picture>
             </picture>
           </div>
         </li>
       </ul>
       <div class="projects-swiper-btns">
-        <button class="projects-btn-prev">
+        <button class="projects-btn-prev" aria-label="Previous project">
           <svg class="projects-swiper-btn-prev" width="24" height="24">
             <use href="/MY-Command-Test-JS-Project/assets/icons-C-ZJ85ZB.svg#icon-arrow-narrow-left"></use>
           </svg>
         </button>
-        <button class="projects-btn-next">
+        <button class="projects-btn-next" aria-label="Next project">
           <svg class="projects-swiper-btn-next" width="24" height="24">
             <use href="/MY-Command-Test-JS-Project/assets/icons-C-ZJ85ZB.svg#icon-arrow-narrow-right"></use>
           </svg>
@@ -561,7 +576,7 @@
             <h3 class="accordion-question">
               What programming languages ​​are most often used in your project?
             </h3>
-            <button class="btn-svg-opn margin-left">
+            <button aria-label="Toggle question" class="btn-svg-opn margin-left">
               <svg class="svg-faq" width="20" height="20">
                 <use href="/MY-Command-Test-JS-Project/assets/icons-C-ZJ85ZB.svg#icon-arrow-down"></use>
               </svg>
@@ -580,7 +595,7 @@
             <h3 class="accordion-question margin-left">
               What are the deadlines for the project?
             </h3>
-            <button class="btn-svg-opn">
+            <button aria-label="Toggle question" class="btn-svg-opn">
               <svg class="svg-faq" width="20" height="20">
                 <use href="/MY-Command-Test-JS-Project/assets/icons-C-ZJ85ZB.svg#icon-arrow-down"></use>
               </svg>
@@ -601,7 +616,7 @@
             <h3 class="accordion-question">
               What payment methods do you accept?
             </h3>
-            <button class="btn-svg-opn margin-left">
+            <button aria-label="Toggle question" class="btn-svg-opn margin-left">
               <svg class="svg-faq" width="20" height="20">
                 <use href="/MY-Command-Test-JS-Project/assets/icons-C-ZJ85ZB.svg#icon-arrow-down"></use>
               </svg>
@@ -620,7 +635,7 @@
             <h3 class="accordion-question margin-left">
               How can I contact you?
             </h3>
-            <button class="btn-svg-opn">
+            <button aria-label="Toggle question" class="btn-svg-opn">
               <svg class="svg-faq" width="20" height="20">
                 <use href="/MY-Command-Test-JS-Project/assets/icons-C-ZJ85ZB.svg#icon-arrow-down"></use>
               </svg>
@@ -639,7 +654,7 @@
             <h3 class="accordion-question">
               Do you provide advice or support?
             </h3>
-            <button class="btn-svg-opn margin-left">
+            <button aria-label="Toggle question" class="btn-svg-opn margin-left">
               <svg class="svg-faq" width="20" height="20">
                 <use href="/MY-Command-Test-JS-Project/assets/icons-C-ZJ85ZB.svg#icon-arrow-down"></use>
               </svg>
@@ -661,7 +676,7 @@
               What does the process of developing a software product look like
               from idea to implementation?
             </h3>
-            <button class="btn-svg-opn">
+            <button aria-label="Toggle question" class="btn-svg-opn">
               <svg class="svg-faq" width="20" height="20">
                 <use href="/MY-Command-Test-JS-Project/assets/icons-C-ZJ85ZB.svg#icon-arrow-down"></use>
               </svg>
@@ -705,10 +720,10 @@
                   media="(max-width: 767px)"
                   srcset="/MY-Command-Test-JS-Project/assets/covers_1-DMoyi-D2.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_1@2x-BZys0wxR.jpg 2x"
                  />
-                  <img 
+                  <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_1-CpHZgMFu.webp" type="image/webp"><img 
                   src="/MY-Command-Test-JS-Project/assets/covers_1-DMoyi-D2.jpg" 
                   alt="StarlightStudio"
-                  class="covers-image"/>     
+                  class="covers-image"/></picture>     
               </picture> 
             </li>
   
@@ -730,10 +745,10 @@
                     srcset="/MY-Command-Test-JS-Project/assets/covers_2-CvGs3UXO.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_2@2x-B8h6Zj8W.jpg 2x"
                    />
   
-                    <img 
+                    <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_2-DqVTnJr-.webp" type="image/webp"><img 
                     src="/MY-Command-Test-JS-Project/assets/covers_2-CvGs3UXO.jpg" 
                     alt="Energy.flow"
-                    class="covers-image"/>  
+                    class="covers-image"/></picture>  
                     
               </picture> 
            </li>
@@ -754,10 +769,10 @@
               srcset="/MY-Command-Test-JS-Project/assets/covers_6-CmYPnjDc.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_6@2x-BQ3HSr_q.jpg 2x"
             />
 
-            <img 
+            <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_6-Bp0wC7EF.webp" type="image/webp"><img 
               src="/MY-Command-Test-JS-Project/assets/covers_6-CmYPnjDc.jpg" 
               alt="Vichuvanka"
-              class="covers-image"/> 
+              class="covers-image"/></picture> 
                 
           </picture> 
            </li>    
@@ -780,10 +795,10 @@
                     srcset="/MY-Command-Test-JS-Project/assets/covers_4-I3yDYjmH.jpg, /MY-Command-Test-JS-Project/assets/covers_4@2x-_5Hld3O6.jpg 2x"
                    />
   
-                    <img 
+                    <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_4-BctESvyQ.webp" type="image/webp"><img 
                     src="/MY-Command-Test-JS-Project/assets/covers_4-I3yDYjmH.jpg" 
                     alt="Chego"
-                    class="covers-image"/>  
+                    class="covers-image"/></picture>  
                     
               </picture>        
            </li>
@@ -806,10 +821,10 @@
                     srcset="/MY-Command-Test-JS-Project/assets/covers_5-BzXRQKgP.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_5@2x-C5w9a6yU.jpg 2x"
                    />
   
-                    <img 
+                    <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_5-ecWJpuaz.webp" type="image/webp"><img 
                     src="/MY-Command-Test-JS-Project/assets/covers_5-BzXRQKgP.jpg" 
                     alt="Mimino"
-                    class="covers-image"/>  
+                    class="covers-image"/></picture>  
                     
               </picture>  
            </li>
@@ -832,10 +847,10 @@
                 srcset="/MY-Command-Test-JS-Project/assets/covers_3-CYuGc2s2.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_3@2x-D52wXVXW.jpg 2x"
                />
 
-                <img 
+                <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_3-1Q6yGiFC.webp" type="image/webp"><img 
                 src="/MY-Command-Test-JS-Project/assets/covers_3-CYuGc2s2.jpg" 
                 alt="Fruitbox"
-                class="covers-image"/>  
+                class="covers-image"/></picture>  
                 
           </picture>
            </li>
@@ -858,10 +873,10 @@
                     srcset="/MY-Command-Test-JS-Project/assets/covers_7-Dmwq3Lgw.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_7@2x-B1yuC7Uk.jpg 2x"
                    />
   
-                    <img 
+                    <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_7-Be_AKUpW.webp" type="image/webp"><img 
                     src="/MY-Command-Test-JS-Project/assets/covers_7-Dmwq3Lgw.jpg" 
                     alt="Green"
-                    class="covers-image"/>  
+                    class="covers-image"/></picture>  
                     
               </picture>  
            </li>
@@ -884,10 +899,10 @@
                     srcset="/MY-Command-Test-JS-Project/assets/covers_8-Bj9ELWn8.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_8@2x-B98Sodjg.jpg 2x"
                    />
   
-                    <img 
-                    src="./img/covers/covers_8.jpg " 
+                    <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_8-WDJG3oGk.webp" type="image/webp"><img 
+                    src="/MY-Command-Test-JS-Project/assets/covers_8-Bj9ELWn8.jpg" 
                     alt="Power"
-                    class="covers-image"/>  
+                    class="covers-image"/></picture>  
                     
               </picture> 
            </li>
@@ -910,10 +925,10 @@
                     srcset="/MY-Command-Test-JS-Project/assets/covers_9-DY8UBBqh.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_9@2x-iYzN3IKs.jpg 2x"
                     />
   
-                    <img 
+                    <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_9-CKm_v3_U.webp" type="image/webp"><img 
                     src="/MY-Command-Test-JS-Project/assets/covers_9-DY8UBBqh.jpg" 
                     alt="Wallet"
-                    class="covers-image"/>  
+                    class="covers-image"/></picture>  
                     
               </picture>  
            </li>
@@ -936,10 +951,10 @@
                     srcset="/MY-Command-Test-JS-Project/assets/covers_10-C7rGMnZy.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_10@2x-D5f6wghm.jpg 2x"
                     />
   
-                    <img 
+                    <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_10-Dfe53keS.webp" type="image/webp"><img 
                     src="/MY-Command-Test-JS-Project/assets/covers_10-C7rGMnZy.jpg" 
                     alt="English"
-                    class="covers-image"/>  
+                    class="covers-image"/></picture>  
                     
               </picture>  
            </li>
@@ -965,10 +980,10 @@
                   srcset="/MY-Command-Test-JS-Project/assets/covers_9-DY8UBBqh.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_9@2x-iYzN3IKs.jpg 2x"
                   />
 
-                  <img 
+                  <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_9-CKm_v3_U.webp" type="image/webp"><img 
                   src="/MY-Command-Test-JS-Project/assets/covers_9-DY8UBBqh.jpg" 
                   alt="Wallet"
-                  class="covers-image"/>  
+                  class="covers-image"/></picture>  
                   
             </picture>  
              </li>
@@ -991,10 +1006,10 @@
                   srcset="/MY-Command-Test-JS-Project/assets/covers_10-C7rGMnZy.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_10@2x-D5f6wghm.jpg 2x"
                   />
 
-                  <img 
+                  <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_10-Dfe53keS.webp" type="image/webp"><img 
                   src="/MY-Command-Test-JS-Project/assets/covers_10-C7rGMnZy.jpg" 
                   alt="English"
-                  class="covers-image"/>  
+                  class="covers-image"/></picture>  
                   
             </picture>  
              </li>
@@ -1017,10 +1032,10 @@
                       srcset="/MY-Command-Test-JS-Project/assets/covers_7-Dmwq3Lgw.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_7@2x-B1yuC7Uk.jpg 2x"
                      />
     
-                    <img 
+                    <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_7-Be_AKUpW.webp" type="image/webp"><img 
                       src="/MY-Command-Test-JS-Project/assets/covers_7-Dmwq3Lgw.jpg" 
                       alt="Green"
-                      class="covers-image"/>
+                      class="covers-image"/></picture>
                       
                 </picture> 
              </li>    
@@ -1043,10 +1058,10 @@
                       srcset="/MY-Command-Test-JS-Project/assets/covers_8-Bj9ELWn8.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_8@2x-B98Sodjg.jpg 2x"
                      />
     
-                    <img 
-                      src="./img/covers/covers_8.jpg " 
+                    <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_8-WDJG3oGk.webp" type="image/webp"><img 
+                      src="/MY-Command-Test-JS-Project/assets/covers_8-Bj9ELWn8.jpg" 
                       alt="Power"
-                      class="covers-image"/>  
+                      class="covers-image"/></picture>  
                       
                 </picture>  
              </li>
@@ -1069,10 +1084,10 @@
                       srcset="/MY-Command-Test-JS-Project/assets/covers_3-CYuGc2s2.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_3@2x-D52wXVXW.jpg 2x"
                      />
     
-                      <img 
+                      <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_3-1Q6yGiFC.webp" type="image/webp"><img 
                       src="/MY-Command-Test-JS-Project/assets/covers_3-CYuGc2s2.jpg" 
                       alt="Fruitbox"
-                      class="covers-image"/>  
+                      class="covers-image"/></picture>  
                       
                 </picture>            
              </li> 
@@ -1095,10 +1110,10 @@
                       srcset="/MY-Command-Test-JS-Project/assets/covers_5-BzXRQKgP.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_5@2x-C5w9a6yU.jpg 2x"
                      />
     
-                      <img 
+                      <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_5-ecWJpuaz.webp" type="image/webp"><img 
                       src="/MY-Command-Test-JS-Project/assets/covers_5-BzXRQKgP.jpg" 
                       alt="Mimino"
-                      class="covers-image"/>  
+                      class="covers-image"/></picture>  
                       
                 </picture>  
              </li>
@@ -1121,10 +1136,10 @@
                       srcset="/MY-Command-Test-JS-Project/assets/covers_4-I3yDYjmH.jpg, /MY-Command-Test-JS-Project/assets/covers_4@2x-_5Hld3O6.jpg 2x"
                      />
     
-                      <img 
+                      <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_4-BctESvyQ.webp" type="image/webp"><img 
                       src="/MY-Command-Test-JS-Project/assets/covers_4-I3yDYjmH.jpg" 
                       alt="Chego"
-                      class="covers-image"/>  
+                      class="covers-image"/></picture>  
                       
                 </picture>        
              </li>
@@ -1147,10 +1162,10 @@
                       srcset="/MY-Command-Test-JS-Project/assets/covers_3-CYuGc2s2.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_3@2x-D52wXVXW.jpg 2x"
                      />
     
-                      <img 
+                      <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_3-1Q6yGiFC.webp" type="image/webp"><img 
                       src="/MY-Command-Test-JS-Project/assets/covers_3-CYuGc2s2.jpg" 
                       alt="Fruitbox"
-                      class="covers-image"/>  
+                      class="covers-image"/></picture>  
                       
                 </picture>            
              </li>  
@@ -1173,10 +1188,10 @@
                       srcset="/MY-Command-Test-JS-Project/assets/covers_2-CvGs3UXO.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_2@2x-B8h6Zj8W.jpg 2x"
                      />
     
-                      <img 
+                      <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_2-DqVTnJr-.webp" type="image/webp"><img 
                       src="/MY-Command-Test-JS-Project/assets/covers_2-CvGs3UXO.jpg" 
                       alt="Energy.flow"
-                      class="covers-image"/>  
+                      class="covers-image"/></picture>  
                       
                 </picture> 
              </li>
@@ -1198,10 +1213,10 @@
                     media="(max-width: 767px)"
                     srcset="/MY-Command-Test-JS-Project/assets/covers_1-DMoyi-D2.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_1@2x-BZys0wxR.jpg 2x"
                    />
-                    <img 
+                    <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_1-CpHZgMFu.webp" type="image/webp"><img 
                     src="/MY-Command-Test-JS-Project/assets/covers_1-DMoyi-D2.jpg" 
                     alt="StarlightStudio"
-                    class="covers-image"/>     
+                    class="covers-image"/></picture>     
                 </picture> 
               </li>
           </ul>
@@ -1225,10 +1240,10 @@
                       srcset="/MY-Command-Test-JS-Project/assets/covers_5-BzXRQKgP.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_5@2x-C5w9a6yU.jpg 2x"
                      />
     
-                      <img 
+                      <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_5-ecWJpuaz.webp" type="image/webp"><img 
                       src="/MY-Command-Test-JS-Project/assets/covers_5-BzXRQKgP.jpg" 
                       alt="Mimino"
-                      class="covers-image"/>  
+                      class="covers-image"/></picture>  
                       
                 </picture>  
              </li>
@@ -1251,10 +1266,10 @@
                       srcset="/MY-Command-Test-JS-Project/assets/covers_4-I3yDYjmH.jpg, /MY-Command-Test-JS-Project/assets/covers_4@2x-_5Hld3O6.jpg 2x"
                      />
     
-                      <img 
+                      <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_4-BctESvyQ.webp" type="image/webp"><img 
                       src="/MY-Command-Test-JS-Project/assets/covers_4-I3yDYjmH.jpg" 
                       alt="Chego"
-                      class="covers-image"/>  
+                      class="covers-image"/></picture>  
                       
                 </picture>        
              </li>
@@ -1277,10 +1292,10 @@
                       srcset="/MY-Command-Test-JS-Project/assets/covers_3-CYuGc2s2.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_3@2x-D52wXVXW.jpg 2x"
                      />
     
-                      <img 
+                      <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_3-1Q6yGiFC.webp" type="image/webp"><img 
                       src="/MY-Command-Test-JS-Project/assets/covers_3-CYuGc2s2.jpg" 
                       alt="Fruitbox"
-                      class="covers-image"/>  
+                      class="covers-image"/></picture>  
                       
                 </picture>            
              </li>  
@@ -1303,10 +1318,10 @@
                 srcset="/MY-Command-Test-JS-Project/assets/covers_6-CmYPnjDc.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_6@2x-BQ3HSr_q.jpg 2x"
                 />
 
-                <img 
+                <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_6-Bp0wC7EF.webp" type="image/webp"><img 
                 src="/MY-Command-Test-JS-Project/assets/covers_6-CmYPnjDc.jpg" 
                 alt="Vichuvanka"
-                class="covers-image"/> 
+                class="covers-image"/></picture> 
                     
               </picture> 
              </li>
@@ -1329,10 +1344,10 @@
                       srcset="/MY-Command-Test-JS-Project/assets/covers_9-DY8UBBqh.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_9@2x-iYzN3IKs.jpg 2x"
                       />
     
-                      <img 
+                      <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_9-CKm_v3_U.webp" type="image/webp"><img 
                       src="/MY-Command-Test-JS-Project/assets/covers_9-DY8UBBqh.jpg" 
                       alt="Wallet"
-                      class="covers-image"/>  
+                      class="covers-image"/></picture>  
                       
                 </picture>  
              </li>
@@ -1355,10 +1370,10 @@
                       srcset="/MY-Command-Test-JS-Project/assets/covers_8-Bj9ELWn8.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_8@2x-B98Sodjg.jpg 2x"
                      />
     
-                      <img 
-                      src="./img/covers/covers_8.jpg " 
+                      <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_8-WDJG3oGk.webp" type="image/webp"><img 
+                      src="/MY-Command-Test-JS-Project/assets/covers_8-Bj9ELWn8.jpg" 
                       alt="Power"
-                      class="covers-image"/>  
+                      class="covers-image"/></picture>  
                       
                 </picture> 
              </li>    
@@ -1382,10 +1397,10 @@
                       srcset="/MY-Command-Test-JS-Project/assets/covers_2-CvGs3UXO.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_2@2x-B8h6Zj8W.jpg 2x"
                      />
     
-                      <img 
+                      <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_2-DqVTnJr-.webp" type="image/webp"><img 
                       src="/MY-Command-Test-JS-Project/assets/covers_2-CvGs3UXO.jpg" 
                       alt="Energy.flow"
-                      class="covers-image"/>  
+                      class="covers-image"/></picture>  
                       
                 </picture> 
              </li>
@@ -1407,10 +1422,10 @@
                     media="(max-width: 767px)"
                     srcset="/MY-Command-Test-JS-Project/assets/covers_1-DMoyi-D2.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_1@2x-BZys0wxR.jpg 2x"
                    />
-                    <img 
+                    <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_1-CpHZgMFu.webp" type="image/webp"><img 
                     src="/MY-Command-Test-JS-Project/assets/covers_1-DMoyi-D2.jpg" 
                     alt="StarlightStudio"
-                    class="covers-image"/>     
+                    class="covers-image"/></picture>     
                 </picture> 
               </li>
     
@@ -1432,10 +1447,10 @@
                     srcset="/MY-Command-Test-JS-Project/assets/covers_10-C7rGMnZy.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_10@2x-D5f6wghm.jpg 2x"
                     />
   
-                    <img 
+                    <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_10-Dfe53keS.webp" type="image/webp"><img 
                     src="/MY-Command-Test-JS-Project/assets/covers_10-C7rGMnZy.jpg" 
                     alt="English"
-                    class="covers-image"/>  
+                    class="covers-image"/></picture>  
                     
               </picture>  
              </li>
@@ -1458,10 +1473,10 @@
                       srcset="/MY-Command-Test-JS-Project/assets/covers_10-C7rGMnZy.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_10@2x-D5f6wghm.jpg 2x"
                       />
     
-                      <img 
+                      <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_10-Dfe53keS.webp" type="image/webp"><img 
                       src="/MY-Command-Test-JS-Project/assets/covers_10-C7rGMnZy.jpg" 
                       alt="English"
-                      class="covers-image"/>  
+                      class="covers-image"/></picture>  
                       
                 </picture>  
              </li>
@@ -1486,10 +1501,10 @@
                       media="(max-width: 767px)"
                       srcset="/MY-Command-Test-JS-Project/assets/covers_1-DMoyi-D2.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_1@2x-BZys0wxR.jpg 2x"
                      />
-                      <img 
+                      <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_1-CpHZgMFu.webp" type="image/webp"><img 
                       src="/MY-Command-Test-JS-Project/assets/covers_1-DMoyi-D2.jpg" 
                       alt="StarlightStudio"
-                      class="covers-image"/>     
+                      class="covers-image"/></picture>     
                   </picture> 
                 </li>
       
@@ -1511,10 +1526,10 @@
                         srcset="/MY-Command-Test-JS-Project/assets/covers_2-CvGs3UXO.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_2@2x-B8h6Zj8W.jpg 2x"
                        />
       
-                        <img 
+                        <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_2-DqVTnJr-.webp" type="image/webp"><img 
                         src="/MY-Command-Test-JS-Project/assets/covers_2-CvGs3UXO.jpg" 
                         alt="Energy.flow"
-                        class="covers-image"/>  
+                        class="covers-image"/></picture>  
                         
                   </picture> 
                </li>
@@ -1537,10 +1552,10 @@
                     srcset="/MY-Command-Test-JS-Project/assets/covers_9-DY8UBBqh.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_9@2x-iYzN3IKs.jpg 2x"
                     />
   
-                    <img 
+                    <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_9-CKm_v3_U.webp" type="image/webp"><img 
                     src="/MY-Command-Test-JS-Project/assets/covers_9-DY8UBBqh.jpg" 
                     alt="Wallet"
-                    class="covers-image"/>  
+                    class="covers-image"/></picture>  
                     
                         
                   </picture>            
@@ -1564,10 +1579,10 @@
                         srcset="/MY-Command-Test-JS-Project/assets/covers_4-I3yDYjmH.jpg, /MY-Command-Test-JS-Project/assets/covers_4@2x-_5Hld3O6.jpg 2x"
                        />
       
-                        <img 
+                        <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_4-BctESvyQ.webp" type="image/webp"><img 
                         src="/MY-Command-Test-JS-Project/assets/covers_4-I3yDYjmH.jpg" 
                         alt="Chego"
-                        class="covers-image"/>  
+                        class="covers-image"/></picture>  
                         
                   </picture>        
                </li>
@@ -1590,10 +1605,10 @@
                         srcset="/MY-Command-Test-JS-Project/assets/covers_5-BzXRQKgP.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_5@2x-C5w9a6yU.jpg 2x"
                        />
       
-                        <img 
+                        <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_5-ecWJpuaz.webp" type="image/webp"><img 
                         src="/MY-Command-Test-JS-Project/assets/covers_5-BzXRQKgP.jpg" 
                         alt="Mimino"
-                        class="covers-image"/>  
+                        class="covers-image"/></picture>  
                         
                   </picture>  
                </li>
@@ -1616,10 +1631,10 @@
                     srcset="/MY-Command-Test-JS-Project/assets/covers_6-CmYPnjDc.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_6@2x-BQ3HSr_q.jpg 2x"
                     />
     
-                    <img 
+                    <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_6-Bp0wC7EF.webp" type="image/webp"><img 
                     src="/MY-Command-Test-JS-Project/assets/covers_6-CmYPnjDc.jpg" 
                     alt="Vichuvanka"
-                    class="covers-image"/> 
+                    class="covers-image"/></picture> 
                         
                   </picture> 
                </li>
@@ -1642,10 +1657,10 @@
                         srcset="/MY-Command-Test-JS-Project/assets/covers_7-Dmwq3Lgw.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_7@2x-B1yuC7Uk.jpg 2x"
                        />
       
-                        <img 
+                        <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_7-Be_AKUpW.webp" type="image/webp"><img 
                         src="/MY-Command-Test-JS-Project/assets/covers_7-Dmwq3Lgw.jpg" 
                         alt="Green"
-                        class="covers-image"/>  
+                        class="covers-image"/></picture>  
                         
                   </picture>  
                </li>
@@ -1668,10 +1683,10 @@
                         srcset="/MY-Command-Test-JS-Project/assets/covers_8-Bj9ELWn8.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_8@2x-B98Sodjg.jpg 2x"
                        />
       
-                        <img 
-                        src="./img/covers/covers_8.jpg " 
+                        <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_8-WDJG3oGk.webp" type="image/webp"><img 
+                        src="/MY-Command-Test-JS-Project/assets/covers_8-Bj9ELWn8.jpg" 
                         alt="Power"
-                        class="covers-image"/>  
+                        class="covers-image"/></picture>  
                         
                   </picture> 
                </li>
@@ -1694,10 +1709,10 @@
                         srcset="/MY-Command-Test-JS-Project/assets/covers_9-DY8UBBqh.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_9@2x-iYzN3IKs.jpg 2x"
                         />
       
-                        <img 
+                        <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_9-CKm_v3_U.webp" type="image/webp"><img 
                         src="/MY-Command-Test-JS-Project/assets/covers_9-DY8UBBqh.jpg" 
                         alt="Wallet"
-                        class="covers-image"/>  
+                        class="covers-image"/></picture>  
                         
                   </picture>  
                </li>
@@ -1720,10 +1735,10 @@
                         srcset="/MY-Command-Test-JS-Project/assets/covers_10-C7rGMnZy.jpg 1x, /MY-Command-Test-JS-Project/assets/covers_10@2x-D5f6wghm.jpg 2x"
                         />
       
-                        <img 
+                        <picture><source srcset="/MY-Command-Test-JS-Project/assets/covers_10-Dfe53keS.webp" type="image/webp"><img 
                         src="/MY-Command-Test-JS-Project/assets/covers_10-C7rGMnZy.jpg" 
                         alt="English"
-                        class="covers-image"/>  
+                        class="covers-image"/></picture>  
                         
                    </picture>  
                </li>
@@ -1779,16 +1794,12 @@
 
     </main>
     <!-- ======= Button UP - DOWN ======= -->
-<a class="arrow-up" href="#" id="ToTop">
+<a class="arrow-up" href="#" id="ToTop" aria-label="up button">
   <svg class="icon-scroll-button" width="25" height="25">
     <use href="/MY-Command-Test-JS-Project/assets/icons-C-ZJ85ZB.svg#icon-arrow-up"></use>
   </svg>
 </a>
-<a class="arrow-up arrow-up-two" href="#work-together" id="OnBottom">
-  <svg class="icon-scroll-button" width="25" height="25">
-    <use href="/MY-Command-Test-JS-Project/assets/icons-C-ZJ85ZB.svg#icon-arrow-down"></use>
-  </svg>
-</a>
+
     <footer class="footer section" id="work-together">
   <div class="container container-two">
     <div class="work-t-allingment">
@@ -1857,7 +1868,7 @@
 <div class="container work-t-modal">
   <div class="work-t-backdrop">
     <div class="work-t-modal-content">
-      <button class="work-t-modal-close-btn js-close-btn" type="button">
+      <button class="work-t-modal-close-btn js-close-btn" type="button" aria-label="Close modal">
         <svg class="work-t-modal-btn-icon" width="12" height="12">
           <use href="/MY-Command-Test-JS-Project/assets/icons-C-ZJ85ZB.svg#icon-close"></use>
         </svg>

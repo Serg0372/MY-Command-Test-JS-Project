@@ -116,7 +116,8 @@
   transition: all 0.35s ease-in-out;
 }
 
-.about-ac-btn:hover {
+.about-ac-btn:hover,
+.about-ac-btn:focus-visible {
   box-shadow: 0 0 10px #ed3b44;
   border: 1px solid #ed3b44;
 }
@@ -128,7 +129,8 @@
   text-align: left;
 }
 
-.about-ac-btn:hover .about-btn-icon {
+.about-ac-btn:hover .about-btn-icon,
+.about-ac-btn:focus-visible .about-btn-icon {
   stroke: #ed3b44;
 }
 
@@ -233,6 +235,7 @@
   flex-direction: row;
   justify-content: center;
   align-items: center;
+  padding: 0;
   border: 1px solid transparent;
   border-radius: 50%;
   width: 32px;
@@ -253,7 +256,8 @@
   transition: all 0.5s ease-in-out;
 }
 
-.about-swiper-btn:hover .about-skills-btn-icon {
+.about-swiper-btn:hover .about-skills-btn-icon,
+.about-swiper-btn:focus-visible .about-skills-btn-icon {
   stroke: #ed3b44;
   stroke-width: 2px;
   filter: drop-shadow(0 0 10px #ed3b44);
@@ -411,7 +415,8 @@
   transition: all 0.5s ease-in-out;
 }
 
-.about-swiper-btn:hover .about-skills-btn-icon {
+.about-swiper-btn:hover .about-skills-btn-icon,
+.about-swiper-btn:focus-visible .about-skills-btn-icon {
   stroke: #ed3b44;
   stroke-width: 2px;
   filter: drop-shadow(0 0 10px #ed3b44);

@@ -39,7 +39,7 @@ function showImage(event) {
         alt="${event.target.alt}"
         class="covers-full-image"
       />
-      <button class="covers-close-button"></button>
+      <button class="covers-close-button" aria-label="Close modal"></button>
     </div>`,
     {
       onShow: instance => {

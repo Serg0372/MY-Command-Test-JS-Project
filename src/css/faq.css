@@ -109,7 +109,8 @@
     text-shadow: 0 0px 4px #fafafa
 }
 
-.btn-svg-opn:hover {
+.btn-svg-opn:hover,
+.btn-svg-opn:focus-visible {
     box-shadow: 0 0 10px #ed3b44;
     /* background-color: #2d2e30; */
     border-color: #ed3b44;
@@ -126,7 +127,8 @@
     transition: stroke 0.5s ease-in-out;
 }
 
-.btn-svg-opn:hover .svg-faq {
+.btn-svg-opn:hover .svg-faq,
+.btn-svg-opn:focus-visible .svg-faq {
     stroke: #ed3b44;
 }
 

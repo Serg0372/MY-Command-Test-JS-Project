@@ -1,19 +1,19 @@
 <header class="header">
   <div class="container header-container">
     <div class="header-logo">
-      <a href="#">
+      <a class="header-logo" href="./index.html" aria-label="Home">
         <img
           class="header-img"
-          srcset="./img/header/logo@2x.png 2x"
           src="./img/header/logo.png"
-          alt="Lloyd Jeferson logo"
-          width="80px"
-          height="80px"
-        /></a>
-        <svg class="header-logo-jeff" width="84px" height="19px">
-          <use href="./img/svg/icons.svg#icon-jefferson"></use>
-        </svg>
-      
+          srcset="./img/header/logo@2x.png 2x"
+          alt="Lloyd Jefferson"
+          width="80"
+          height="80"
+        />
+      </a>
+      <svg class="header-logo-jeff" width="84px" height="19px">
+        <use href="./img/svg/icons.svg#icon-jefferson"></use>
+      </svg>
     </div>
 
     <div class="menu-flex">
@@ -41,7 +41,11 @@
 
     <a class="header-button" href="#work-together">Order the project</a>
 
-    <button class="header-btn-burger js-open-menu" type="button">
+    <button
+      class="header-btn-burger js-open-menu"
+      type="button"
+      aria-label="Open menu"
+    >
       <svg class="header-icon-burger" width="28px" height="28px">
         <use href="./img/svg/icons.svg#icon-burger"></use>
       </svg>
@@ -75,7 +79,11 @@
         <div class="menu-mobile-background menu-in-view"></div>
       </div>
 
-      <button class="menu-close-btn js-close-menu" type="button">
+      <button
+        class="menu-close-btn js-close-menu"
+        type="button"
+        aria-label="Close menu"
+      >
         <svg class="menu-close-btn-icon" width="28px" height="28px">
           <use href="./img/svg/icons.svg#icon-close"></use>
         </svg>

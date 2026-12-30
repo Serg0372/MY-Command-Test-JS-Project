@@ -121,7 +121,9 @@ scroll-behavior: smooth;
 }
 
 .reviews-btn-previous:hover,
-.reviews-btn-next:hover {
+.reviews-btn-previous:focus-visible,
+.reviews-btn-next:hover,
+.reviews-btn-next:focus-visible {
   border-color: #ed3b44;
   box-shadow: 0 0 15px #ed3b44;
 }
@@ -133,7 +135,9 @@ scroll-behavior: smooth;
 }
 
 .reviews-btn-previous:hover .reviews-button-icon,
-.reviews-btn-next:hover .reviews-button-icon {
+.reviews-btn-previous:focus-visible .reviews-button-icon,
+.reviews-btn-next:hover .reviews-button-icon,
+.reviews-btn-next:focus-visible .reviews-button-icon {
   stroke: #ed3b44;
 }
 

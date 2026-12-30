@@ -59,6 +59,12 @@
   display: inline-block;
 }
 
+.projects-link:hover,
+.projects-link:focus-visible {
+  background: #e0373f;
+  box-shadow: 0 0 15px #ed3b44;
+}
+
 .projects-image-wrapper {
   background: #242527;
   border-radius: 0 0 24px 24px;
@@ -99,7 +105,9 @@
 }
 
 .projects-btn-prev:hover,
-.projects-btn-next:hover {
+.projects-btn-prev:focus-visible,
+.projects-btn-next:hover,
+.projects-btn-next:focus-visible {
   border-color: #ed3b44;
   box-shadow: 0 0 15px #ed3b44;
 }
@@ -112,7 +120,9 @@
 }
 
 .projects-btn-prev:hover .projects-swiper-btn-prev,
-.projects-btn-next:hover .projects-swiper-btn-next {
+.projects-btn-prev:focus-visible .projects-swiper-btn-prev,
+.projects-btn-next:hover .projects-swiper-btn-next,
+.projects-btn-next:focus-visible .projects-swiper-btn-next {
   stroke: #ed3b44;
 }
 

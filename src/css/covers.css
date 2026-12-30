@@ -13,12 +13,12 @@ body {
     overflow: hidden;
     position: relative;
     background-size: cover;
-    background-image: url(/img/covers/covers-bckgr.png);
+    background-image: url(/img/covers/covers-bckgr.webp);
 }
 
 @media screen and (min-resolution: 192dpi) {
     .section-covers{
-        background-image: url(/img/covers/covers-bckgr@2x.png);
+        background-image: url(/img/covers/covers-bckgr@2x.webp);
     }
 }
 
@@ -142,9 +142,9 @@ body {
 
  
 .covers-close-button:hover,
-.covers-close-button:focus {
+.covers-close-button:focus-visible {
     box-shadow: 0 0 15px #ed3b44;
-    border: 1px solid #ed3b44;;
+    border: 1px solid #ed3b44;
     color: #ed3b44;
     background-color: #fafafafa;
 }

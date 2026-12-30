@@ -31,12 +31,14 @@ margin-left: auto;
         transition:all 0.45s ease-in-out;
 }
 
-.benefits-item:hover {
+.benefits-item:hover,
+.benefits-item:focus-within {
     border: solid 1px #ed3b44;
     box-shadow: 0 0 15px #ed3b44;
 }
 
-.benefits-item:hover .benefits-list-text{
+.benefits-item:hover .benefits-list-text,
+.benefits-item:focus-within .benefits-list-text{
     color: #fafafa;
 }
 
@@ -52,7 +54,8 @@ margin-left: auto;
         gap: 16px;
 }
 
-.benefits-item:hover .benefits-item-icon{
+.benefits-item:hover .benefits-item-icon,
+.benefits-item:focus-within .benefits-item-icon{
     scale: 1.2;
 }
 
@@ -99,7 +102,8 @@ margin-left: auto;
         
 }
 
-.benefits-btn:hover {
+.benefits-btn:hover,
+.benefits-btn:focus-visible {
     box-shadow: 0 0 15px #ed3b44;
     border: 1px solid #ed3b44;
 }
@@ -112,7 +116,8 @@ margin-left: auto;
         transition: all 0.5s ease-in-out;
 }
 
-.benefits-btn:hover .benefits-btn-text{
+.benefits-btn:hover .benefits-btn-text,
+.benefits-btn:focus-visible .benefits-btn-text{
     color: #ed3b44;
 }
 

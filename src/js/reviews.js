@@ -7,6 +7,13 @@ const listEl = document.querySelector('.js-reviews-box-list');
 
 axios.defaults.baseURL = 'https://portfolio-js.b.goit.study/api';
 
+function cleanReviewSlideRoles(root) {
+  if (!root) return;
+  root.querySelectorAll('li.reviews-list-card[role]').forEach(card => {
+    card.removeAttribute('role');
+  });
+}
+
 async function getReviewsData() {
   try {
     const response = await axios.get(`/reviews`);
@@ -30,7 +37,7 @@ async function renderReviews() {
     const reviewsList = reviewsData
       .map(
         review => `
-          <li class="swiper-slide reviews-list-card">
+          <li class="swiper-slide reviews-list-card" tabindex="0">
             <img src="${review.avatar_url}" 
                  loading="lazy" 
                  alt="${review.author}" 
@@ -56,8 +63,8 @@ async function renderReviews() {
 async function initSwiper() {
   await renderReviews();
 
-  new Swiper('.reviews-swiper', {
-    modules: [Keyboard],
+  const reviewsSwiper = new Swiper('.reviews-swiper', {
+    modules: [Navigation, Keyboard],
     direction: 'horizontal',
     slidesPerView: 1,
     spaceBetween: 16,
@@ -80,6 +87,26 @@ async function initSwiper() {
         slidesPerView: 4,
       },
     },
+    on: {
+      init(swiper) {
+        cleanReviewSlideRoles(swiper.el);
+      },
+      slideChange(swiper) {
+        cleanReviewSlideRoles(swiper.el);
+      },
+    },
   });
+
+  if (listEl) {
+    cleanReviewSlideRoles(reviewsSwiper.el);
+    new MutationObserver(() => {
+      cleanReviewSlideRoles(listEl);
+    }).observe(listEl, {
+      childList: true,
+      subtree: true,
+      attributes: true,
+      attributeFilter: ['role'],
+    });
+  }
 }
 initSwiper();
